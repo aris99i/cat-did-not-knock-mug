@@ -12,7 +12,7 @@ spill, and a face that says the cat was nowhere near it.
 ## How it runs
 
 `main.py` decodes the shipped picture (1024x1024, base64 in
-`image_data.py`) to `entry.png` in the output directory. No network, no randomness: every
+`image_data.py`, JPEG under the 1 MiB gate) to `entry.png` in the output directory. No network, no randomness: every
 run writes the identical bytes.
 
 Built for the make.fun bounty "The Cat Clearly Did Not Knock Over That

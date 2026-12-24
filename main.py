@@ -1,6 +1,6 @@
 """Entry program: write the square cat picture to the output folder.
 
-The picture (1024x1024 PNG) ships in this repository base64-encoded in
+The picture (1024x1024 JPEG, under the 1 MiB gate) ships in this repository base64-encoded in
 image_data.py, so the repo stays text-only. Running this program decodes
 those exact bytes to entry.png inside the output directory the grader
 provides, so every run produces the identical image.
